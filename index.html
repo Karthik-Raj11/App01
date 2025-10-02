@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ProductsBazaar</title>
+  <link rel="stylesheet" href="index.css" />
+  <style>
+    #homeSection {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Login Section -->
+  <section class="app-con" id="loginSection">
+    <div class="login-wrapper">
+      <div class="logo-container">
+        <video class="logo-video" autoplay muted loop playsinline>
+          <source src="https://res.cloudinary.com/da7rwngae/video/upload/v1757838488/p_k2w4bl.mp4" type="video/mp4">
+        </video>
+      </div>
+      <form id="loginFormId" class="login-form">
+        <h2>Login</h2>
+        <div class="form-control">
+          <label for="userId">Username</label>
+          <input type="text" placeholder="Username" id="userId" />
+        </div>
+        <div class="form-control">
+          <label for="passId">Password</label>
+          <input type="password" placeholder="Password" id="passId" />
+        </div>
+        <button class="submit-btn" type="submit">Submit</button>
+        <div id="error"></div>
+        <p>Don't have an account? <a href="#" id="Register">Register</a></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Register Section -->
+  <section class="app-con" id="registerSection" style="display: none;">
+    <div class="login-wrapper">
+      <form id="registerFormId" class="login-form">
+        <h2>Register</h2>
+        <div class="form-control">
+          <label for="newUsername">Username</label>
+          <input type="text" id="newUsername" placeholder="Enter new username" />
+        </div>
+        <div class="form-control">
+          <label for="newPassword">Password</label>
+          <input type="password" id="newPassword" placeholder="Enter new password" />
+        </div>
+        <button class="submit-btn" type="submit">Register</button>
+        <div id="registerError"></div>
+        <p>Already have an account? <a href="#" id="loginClick">Login</a></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Home Section -->
+  <section class="homeSection" id="homeSection">
+    <header>
+    <h1>Welcome to <span class="product-t">Product</span> <span class="bazzar-t">Bazzar</span></h1>
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Cloths">Cloths</option>
+        <option value="Food">Food</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <div id="product-container"></div>
+  </main>
+
+  <footer>
+    <h2>🛒 Shopping Cart</h2>
+    <div id="cart"></div>
+  </footer>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
